@@ -1,10 +1,8 @@
-package com.lslion.ioe_tao.nettyServer;
+package com.dao.ioe.nettyClient;
 
 
-import io.netty.channel.Channel;
 
-
-public interface NettyServerListener {
+public interface NettyListener {
 
     public final static byte STATUS_CONNECT_SUCCESS = 1;
 
@@ -13,17 +11,13 @@ public interface NettyServerListener {
     public final static byte STATUS_CONNECT_ERROR = 0;
 
 
+    /**
+     * 当接收到系统消息
+     */
     void onMessageResponse(Object msg);
 
     /**
-     * 与客户端建立连接
-     * @param channel
+     * 当服务状态发生变化时触发
      */
-    void onChannel(Channel channel);
-
-    void onStartServer();
-    void onStopServer();
-
-
     public void onServiceStatusConnectChanged(int statusCode);
 }

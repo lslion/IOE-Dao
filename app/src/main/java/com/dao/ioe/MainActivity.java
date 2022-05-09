@@ -1,4 +1,4 @@
-package com.lslion.ioe_tao;
+package com.dao.ioe;
 
 import static android.widget.Toast.LENGTH_SHORT;
 
@@ -12,12 +12,12 @@ import android.view.View;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.lslion.ioe_tao.nettyClient.NettyClient;
-import com.lslion.ioe_tao.nettyClient.NettyListener;
-import com.lslion.ioe_tao.nettyServer.NettyServerListener;
-import com.lslion.ioe_tao.nettyServer.EchoServer;
-import com.lslion.ioe_tao.nsdClient.NsdClient;
-import com.lslion.ioe_tao.nsdServer.NSDServer;
+import com.dao.ioe.nettyClient.NettyClient;
+import com.dao.ioe.nettyClient.NettyListener;
+import com.dao.ioe.nettyServer.NettyServerListener;
+import com.dao.ioe.nettyServer.EchoServer;
+import com.dao.ioe.nsdClient.NsdClient;
+import com.dao.ioe.nsdServer.NSDServer;
 
 import io.netty.channel.Channel;
 import io.netty.channel.ChannelFuture;

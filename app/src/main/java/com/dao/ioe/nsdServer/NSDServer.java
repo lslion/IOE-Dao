@@ -1,4 +1,4 @@
-package com.lslion.ioe_tao.nsdServer;
+package com.dao.ioe.nsdServer;
 
 import android.content.Context;
 import android.net.nsd.NsdManager;
